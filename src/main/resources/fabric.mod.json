@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "diamond-apple-test",
+  "version": "1.0.0",
+  "name": "Diamond Apple Test",
+  "description": "Adds a diamond apple item with powerful effects",
+  "authors": ["ali77sina"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.diamondapple.DiamondAppleMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
